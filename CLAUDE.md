@@ -38,15 +38,19 @@ The user's résumé is the source of truth for all content. Public copy: `public
 has a page 2 of "Unused" notes and stays local; `.gitignore` blocks `public/*Resume*.pdf` except
 `resume.pdf`. When the user sends a new résumé: re-read it, confirm there's no phone number and
 no scratch pages, re-extract page 1, and re-align `content/` with it.
+The 2026-11-30 résumé (`Guillermo_Reyes_Villalta_May2029.pdf`, iCloud) prints the phone in the
+header. It was removed with true PyMuPDF redaction (scratch venv, not a project dep) and the
+contact line re-set centered in Times; verify no "4210" in decompressed streams before publishing.
 
-## Open TODOs (as of 2026-09-23)
+## Open TODOs (as of 2026-11-30)
 1. Bottoms Up!: `TODO_GITHUB_LINK`, `TODO_SPEC_LINK` in `content/projects.ts`.
 2. Medical Portal: `TODO_GITHUB_LINK` (delete if the code stays private).
-3. Career Fair Contact Manager: `TODO_SPEC_LINK`.
+3. Career Fair Contact Manager: `TODO_GITHUB_LINK` (résumé says open-source), `TODO_SPEC_LINK`.
 4. Project screenshots: optional `image` field per project; files go in `public/projects/`.
 5. User will send more projects later: add them as objects in `content/projects.ts`.
 
 Done: headshot (600×600 JPG), résumé published (1 page, phone-free), content aligned to résumé
 incl. TypeScript. User confirmed (2026-09-23) content that isn't on the résumé but is correct:
 GT threads (AI & Cybersecurity), Fintech minor, "Atlanta, GA · from El Salvador", and the bio's
-closing line about internships. Last Lighthouse: mobile 96/100/100/100, desktop 100×4.
+closing line about internships. Kept although no longer on the 2026-11-30 résumé: IB Diploma
+(education), spoken-language proficiency levels, Gmail as the contact email. Last Lighthouse: mobile 96/100/100/100, desktop 100×4.
