@@ -7,10 +7,20 @@ export const leadership: Leadership[] = [
     role: "IT Chair",
     start: "Aug 2026",
     end: "Present",
+    highlight: "500+ requests",
     bullets: [
-      "Rebuilding the voting system to prevent overload crashes.",
-      "Building a secure admin portal.",
-      "Optimized general body meeting (GBM) check-in forms.",
+      "Optimized General Body Meeting (GBM) check-in forms to handle over 500 requests.",
+      "Rebuilt the voting system to prevent overload crashes.",
+      "Building a secure admin portal (React, AWS S3, Firebase).",
+    ],
+  },
+  {
+    organization: "Office of Undergraduate Admission",
+    role: "Student Assistant & Tour Guide",
+    start: "Aug 2026",
+    end: "Present",
+    bullets: [
+      "Guide weekly 90-minute tours for ~20 attendees, serving as a primary ambassador for the Institute.",
     ],
   },
   {

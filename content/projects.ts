@@ -12,17 +12,20 @@ export const projects: Project[] = [
     title: "Bottoms Up!",
     year: "2026",
     summary:
-      "Privacy-first iOS app for group social sessions with real-time scoring and ephemeral photos.",
+      "Privacy-focused iOS app for group social outings, submitted to the App Store; ~42 beta testers with ~70% weekly retention.",
     description: [
-      "Bottoms Up! is an iOS app for group social sessions, with real-time scoring and ephemeral photo storage, built in Swift and SwiftUI on Firebase.",
-      "I designed and specified the app and am now building it, following Spec Driven Development (SDD). I authored a 400+ line technical spec covering identity, the data model and safety-by-design requirements, and the architecture is privacy-first.",
+      "Bottoms Up! is an iOS app for group social outings, with real-time group scoring and ephemeral photo storage, built in Swift and SwiftUI on Firebase. It has been submitted to the App Store (pending review).",
+      "The architecture is privacy-focused: photos auto-expire and Firestore access policies limit who can read what. I mitigated the ethical risks of underage use and social pressure through age gating, no-penalty opt-outs and pacing rewards.",
+      "I built it following Spec-Driven Development (SDD), starting from a 400+ line technical spec covering identity, the data model and safety-by-design requirements.",
     ],
     tags: ["Swift", "SwiftUI", "Firebase", "iOS", "SDD", "Privacy"],
     role: "Designer, spec author & developer",
     outcomes: [
-      "Authored a 400+ line technical spec covering identity, data model and safety-by-design requirements.",
-      "Real-time scoring across group sessions.",
-      "Ephemeral photo storage within a privacy-first architecture.",
+      "Submitted to the App Store (pending review); ~42 beta testers with ~70% weekly retention.",
+      "Built real-time group scoring and ephemeral photo storage.",
+      "Privacy-focused architecture with auto-expiring photos and Firestore access policies.",
+      "Age gating, no-penalty opt-outs and pacing rewards to mitigate underage use and social pressure.",
+      "Authored a 400+ line SDD technical spec covering identity, data model and safety-by-design requirements.",
     ],
     links: {
       github: "TODO_GITHUB_LINK",
@@ -32,50 +35,51 @@ export const projects: Project[] = [
     status: "In progress",
   },
   {
+    slug: "career-fair-contact-manager",
+    title: "Career Fair Contact Manager",
+    year: "2026",
+    summary:
+      "Open-source, cross-platform personal CRM: offline-first iOS app with real-time WebSocket sync to web.",
+    description: [
+      "An open-source personal CRM for tracking networking contacts from career fairs and events. The iOS app (Swift) is offline-first and syncs to a React web client in real time over WebSockets.",
+      "I designed a RESTful, JWT-authenticated API and the data model for contacts, logs and follow-ups. I use it to manage 40+ contacts.",
+    ],
+    tags: ["Swift", "React", "iOS", "WebSockets", "REST API", "JWT", "Offline-first"],
+    role: "Designer & developer",
+    outcomes: [
+      "Used to manage 40+ contacts.",
+      "Offline-first iOS app with real-time WebSocket sync to web.",
+      "RESTful, JWT-authenticated API and data model for contacts, logs and follow-ups.",
+    ],
+    links: {
+      github: "TODO_GITHUB_LINK",
+      caseStudy: "TODO_SPEC_LINK",
+    },
+    featured: true,
+    status: "Shipped",
+  },
+  {
     slug: "medical-portal",
     title: "Medical Portal",
     year: "2024",
     summary:
-      "Patient-records system sold to three doctors, saving each two hours per workday.",
+      "Patient-records system sold to 3 doctors, saving each ~2 hours per workday.",
     description: [
-      "From April to August 2024 I designed, developed and sold a medical portal to three doctors. It digitizes patient records in MongoDB.",
-      "The portal also automates prescription-note printing. Together, these changes saved each doctor two hours per workday.",
+      "From April to August 2024 I designed, developed and sold a medical portal to 3 doctors, saving each ~2 hours per workday.",
+      "It digitizes patient records in MongoDB with HIPAA-aligned safeguards through encryption and access control, and automates prescription printing. I handled distribution to clinics via local install.",
     ],
-    tags: ["MongoDB", "Healthcare", "Automation"],
+    tags: ["Python", "MongoDB", "Healthcare", "Security", "Automation"],
     role: "Designer, developer & seller",
     outcomes: [
-      "Sold to three doctors.",
-      "Saved each doctor two hours per workday.",
-      "Digitized patient records in MongoDB and automated prescription-note printing.",
+      "Sold to 3 doctors, saving each ~2 hours per workday.",
+      "Digitized patient records in MongoDB with HIPAA-aligned safeguards (encryption and access control).",
+      "Automated prescription printing; distributed to clinics via local install.",
     ],
     links: {
       github: "TODO_GITHUB_LINK",
     },
     featured: true,
     status: "Shipped",
-  },
-  {
-    slug: "career-fair-contact-manager",
-    title: "Career Fair Contact Manager",
-    year: "2026",
-    summary:
-      "Cross-platform personal CRM for networking contacts: offline-first iOS with real-time sync to web.",
-    description: [
-      "A personal CRM I designed and specified for tracking networking contacts from career fairs and events. The iOS client is offline-first and syncs to a web client in real time over WebSockets.",
-      "I designed a RESTful, JWT-authenticated API and a structured data model for contacts, interaction logs and follow-up tracking.",
-    ],
-    tags: ["iOS", "WebSockets", "REST API", "JWT", "Offline-first"],
-    role: "Designer & spec author",
-    outcomes: [
-      "Designed and specified the full system, including a RESTful, JWT-authenticated API.",
-      "Structured data model for contacts, interaction logs and follow-up tracking.",
-      "Offline-first iOS client with real-time WebSocket sync to web.",
-    ],
-    links: {
-      caseStudy: "TODO_SPEC_LINK",
-    },
-    featured: true,
-    status: "Spec/Design",
   },
 ];
 
